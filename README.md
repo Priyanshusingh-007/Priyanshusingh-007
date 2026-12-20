@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hey, I'm Priyanshu 👋
 
-<!--
-**Priyanshusingh-007/Priyanshusingh-007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate at **University of Delhi (Faculty of Technology)**, interested in understanding how technology works from the fundamentals to real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building my foundation in programming, data structures, algorithms and computer science while exploring AI/ML and cybersecurity.
+
+---
+
+### 🚀 Currently Learning
+
+- C / C++ – Programming fundamentals and problem solving
+- Python – Programming and automation
+- Data Structures & Algorithms – Problem solving and algorithmic thinking
+- AI & Machine Learning – Exploring intelligent systems
+- Linux – Operating systems and system internals
+
+### 💻 Tech Stack
+
+**Languages**
+
+- C
+- C++
+- Python
+
+**Tools & Technologies**
+
+- Git & GitHub
+- Linux / Ubuntu
+- VS Code
+- MySQL
+- Django (Basics)
+
+### 🎯 Current Goals
+
+- Strengthen my DSA and problem-solving skills.
+- Build meaningful open-source contributions.
+- Explore AI/ML and cybersecurity.
+- Participate in hackathons and technical projects.
+- Understand computer science beyond just writing code.
+
+### 📌 Projects
+
+Currently working on projects to apply my programming knowledge and develop practical engineering skills.
+
+More projects coming soon!
+
+---
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Priyanshusingh-007&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanshusingh-007&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+*"Learning by building, improving by solving, and growing through consistency."*
