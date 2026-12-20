@@ -31,6 +31,8 @@ Currently building my foundation in programming, data structures, algorithms and
 - VS Code
 - MySQL
 - Django (Basics)
+- numpy(basics)
+- pandas(basics)
 
 ### 🎯 Current Goals
 
