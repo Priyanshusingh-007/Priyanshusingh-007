@@ -43,12 +43,14 @@ Currently building my foundation in programming, data structures, algorithms and
 - Participate in hackathons and technical projects.
 - Understand computer science beyond just writing code.
 
-### 📌 Projects
+## 📌 Projects
 
-Currently working on projects to apply my programming knowledge and develop practical engineering skills.
+### [Heart Disease Risk Predictor](https://github.com/Priyanshusingh-007/heart-disease-prediction)
+An interactive machine learning web app that predicts heart disease risk from clinical features using a **K-Nearest Neighbors (KNN)** classifier (86.4% accuracy, 0.88 F1 score).
+- **Tech Stack:** Python, scikit-learn, pandas, joblib, Streamlit
+- **Links:** [Live Demo](https://heart-risk-predictor-knn.streamlit.app/) · [Source Code](https://github.com/Priyanshusingh-007/heart-disease-prediction)
 
-More projects coming soon!
-
+*More projects coming soon!*
 ---
 ### 📊 GitHub Statistics
 
