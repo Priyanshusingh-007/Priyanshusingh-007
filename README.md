@@ -33,6 +33,7 @@ Currently building my foundation in programming, data structures, algorithms and
 - Django (Basics)
 - numpy(basics)
 - pandas(basics)
+- scikit-learn(basics)
 
 ### 🎯 Current Goals
 
