@@ -14,7 +14,8 @@ Building a strong foundation in **DSA, AI/ML, Linux, and cybersecurity** through
 ### 📌 Projects
 - **[Heart Disease Risk Predictor](https://github.com/Priyanshusingh-007/heart-disease-prediction)** — Interactive ML web app predicting heart disease risk with a KNN classifier (86.4% accuracy, 0.88 F1) built using Python, scikit-learn, pandas, and Streamlit.  
   🔗 [Live Demo](https://heart-risk-predictor-knn.streamlit.app/) · [Source Code](https://github.com/Priyanshusingh-007/heart-disease-prediction)
-
+\- [**Emotion Classifier**](https://github.com/Priyanshusingh-007/emotion_classifier_app?utm_source=chatgpt.com) — Interactive NLP web app that classifies text into six emotions (Sadness, Anger, Love, Surprise, Fear, and Joy) using Logistic Regression and Bag of Words, achieving **86.28% accuracy**. Built with Python, scikit-learn, and Streamlit.\
+🔗 [Live Demo](https://emotionclassifier-app.streamlit.app/?utm_source=chatgpt.com) · [Source Code](https://github.com/Priyanshusingh-007/emotion_classifier_app?utm_source=chatgpt.com)
 *More projects coming soon!*
 
 ---
